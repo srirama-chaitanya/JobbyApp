@@ -1,0 +1,181 @@
+.jobs-route-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.jobs-content {
+  display: flex;
+}
+
+.jobs-filters-section {
+  width: 30%;
+  margin-right: 20px;
+}
+
+.jobs-list-section {
+  width: 70%;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 5px;
+}
+
+.search-input {
+  background: none;
+  border: none;
+  flex-grow: 1;
+  padding: 10px;
+  color: #f1f5f9;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+}
+
+.search-icon {
+  color: #f1f5f9;
+  font-size: 20px;
+}
+
+.jobs-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* Profile Section */
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  background-color: #2c364c;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.profile-name {
+  color: #6366f1;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.profile-bio {
+  color: #2c364c;
+  font-size: 14px;
+}
+
+.profile-failure-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Filters Section */
+.filter-group-container {
+  margin-bottom: 20px;
+}
+
+.filter-heading {
+  color: #f8fafc;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.filter-list {
+  list-style: none;
+  padding: 0;
+}
+
+.filter-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.checkbox-input,
+.radio-input {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+  accent-color: #f8fafc;
+}
+
+.checkbox-label,
+.radio-label {
+  color: #f8fafc;
+  font-size: 16px;
+}
+
+.separator {
+  border: 1px solid #475569;
+  margin: 20px 0;
+}
+
+/* Jobs Failure/No Jobs View */
+.jobs-loader-container,
+.jobs-failure-view-container,
+.no-jobs-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  text-align: center;
+}
+
+.no-jobs-image {
+  width: 250px;
+}
+
+.no-jobs-heading {
+  color: #f8fafc;
+  font-size: 28px;
+  margin-top: 20px;
+}
+
+.no-jobs-description {
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+.failure-view-image {
+  width: 250px;
+}
+
+.failure-heading {
+  color: #f8fafc;
+  font-size: 28px;
+  margin-top: 20px;
+}
+
+.failure-description {
+  color: #94a3b8;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.retry-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}

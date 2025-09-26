@@ -1,0 +1,99 @@
+.similar-job-item {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  width: 30%;
+  transition: transform 0.3s;
+}
+
+.similar-job-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.job-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Reusing styles from JobCard for logo, rating, location/employment */
+.logo-rating-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.company-logo {
+  width: 50px;
+  margin-right: 10px;
+}
+
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.job-title {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.star-icon {
+  color: #fbbf24;
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+.rating-text {
+  color: #f8fafc;
+  font-size: 12px;
+  margin: 0;
+}
+
+.description-heading {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.description-text {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.location-employment-container {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.icon-text-container {
+  display: flex;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.icon {
+  color: #f8fafc;
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+.icon-text {
+  color: #f8fafc;
+  font-size: 12px;
+  margin: 0;
+}
